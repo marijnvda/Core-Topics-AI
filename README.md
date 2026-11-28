@@ -1,6 +1,6 @@
 # Core-Topics-AI
 
-All data used and evaluation done was done using the WinoMT dataset (https://github.com/gabrielStanovsky/mt_gender/), and evaluated according to their pipeline.
+All data and procedures were using the WinoMT dataset (https://github.com/gabrielStanovsky/mt_gender/), and evaluated according to their pipeline.
 
 Few-Shot Two-Stage Approach:
 - Contains the code for the machine translation method
