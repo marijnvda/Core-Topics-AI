@@ -1,0 +1,79 @@
+ARG=i
+ARG=d
+ARG=o
+ARG=v
+INITIAL PASS 
+...
+expected target length = source length * 1.04564
+ITERATION 1
+...
+  log_e likelihood: -873154
+  log_2 likelihood: -1.2597e+06
+     cross entropy: 29.8974
+        perplexity: 1e+09
+      posterior p0: 0.08
+ posterior al-feat: -0.173718
+       size counts: 134
+ITERATION 2
+...
+  log_e likelihood: -167645
+  log_2 likelihood: -241860
+     cross entropy: 5.74026
+        perplexity: 53.4554
+      posterior p0: 0.0307843
+ posterior al-feat: -0.106529
+       size counts: 134
+  1  model al-feat: -0.164491 (tension=4)
+  2  model al-feat: -0.139422 (tension=5.15925)
+  3  model al-feat: -0.127777 (tension=5.81712)
+  4  model al-feat: -0.121087 (tension=6.24208)
+  5  model al-feat: -0.116839 (tension=6.53324)
+  6  model al-feat: -0.113983 (tension=6.73944)
+  7  model al-feat: -0.111992 (tension=6.88852)
+  8  model al-feat: -0.110571 (tension=6.9978)
+     final tension: 7.07865
+ITERATION 3
+...
+  log_e likelihood: -108157
+  log_2 likelihood: -156037
+     cross entropy: 3.70336
+        perplexity: 13.0263
+      posterior p0: 0.0275147
+ posterior al-feat: -0.0852836
+       size counts: 134
+  1  model al-feat: -0.10954 (tension=7.07865)
+  2  model al-feat: -0.103692 (tension=7.56378)
+  3  model al-feat: -0.0996113 (tension=7.93194)
+  4  model al-feat: -0.0966288 (tension=8.21849)
+  5  model al-feat: -0.0943784 (tension=8.4454)
+  6  model al-feat: -0.0926413 (tension=8.62729)
+  7  model al-feat: -0.0912776 (tension=8.77445)
+  8  model al-feat: -0.0901931 (tension=8.89433)
+     final tension: 8.99252
+ITERATION 4
+...
+  log_e likelihood: -95739.8
+  log_2 likelihood: -138123
+     cross entropy: 3.27819
+        perplexity: 9.70139
+      posterior p0: 0.0293271
+ posterior al-feat: -0.0797923
+       size counts: 134
+  1  model al-feat: -0.089322 (tension=8.99252)
+  2  model al-feat: -0.0876738 (tension=9.18311)
+  3  model al-feat: -0.0863517 (tension=9.34074)
+  4  model al-feat: -0.0852786 (tension=9.47193)
+  5  model al-feat: -0.0843994 (tension=9.58165)
+  6  model al-feat: -0.0836737 (tension=9.67379)
+  7  model al-feat: -0.083071 (tension=9.75142)
+  8  model al-feat: -0.082568 (tension=9.81699)
+     final tension: 9.87251
+ITERATION 5 (FINAL)
+...
+  log_e likelihood: -91892.4
+  log_2 likelihood: -132573
+     cross entropy: 3.14646
+        perplexity: 8.85477
+      posterior p0: 0
+ posterior al-feat: 0
+       size counts: 134
